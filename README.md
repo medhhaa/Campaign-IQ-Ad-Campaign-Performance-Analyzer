@@ -48,6 +48,15 @@ An end-to-end data analysis project that applies A/B testing, hypothesis testing
 
 ---
 
+## 📂 Dataset
+
+- **Source:** Annual 2019 marketing campaign data
+- **Size:** 365 rows × 17 columns (one row per day)
+- **Platforms:** Facebook Ads, Google AdWords
+- **Features per platform:** Ad Views, Clicks, Conversions, Ad Cost, CTR, Conversion Rate, Cost per Click
+
+---
+
 ## 🔬 Methodology
 
 Each analytical step is documented with the rationale behind the approach — not just what was done, but why.
@@ -70,10 +79,10 @@ Each analytical step is documented with the rationale behind the approach — no
 **4. Hypothesis Testing**
 - Welch's two-sample t-test (primary): t = 32.88, p < 10⁻¹³⁰
 - Mann-Whitney U test (non-parametric validation): p < 10⁻¹⁰⁴
-- Both tests converge — conclusion is robust to distributional assumptions
+- Both tests converge: it is robust to distributional assumptions
 
 **5. Effect Size & Power Analysis**
-- Cohen's d = 2.43 (Huge) — statistically AND practically significant
+- Cohen's d = 2.43 (Huge) - statistically AND practically significant
 - Power analysis shows the effect is detectable with as few as 5 days of data
 - 365-day study is highly overpowered, maximizing result reliability
 
@@ -102,20 +111,20 @@ Each analytical step is documented with the rationale behind the approach — no
 | Data Manipulation | `pandas`, `numpy` |
 | Visualization | `matplotlib`, `seaborn` |
 | Statistical Testing | `scipy.stats` (Shapiro-Wilk, Welch's t-test, Mann-Whitney U, Pearson/Spearman) |
+| A/B Testing | Welch's t-test, Mann-Whitney U, Cohen's d, Power Analysis, Normality Testing |
 | Machine Learning | `scikit-learn` (LinearRegression, cross_val_score, R², RMSE, MAE) |
 | Time Series | `statsmodels` (seasonal_decompose, cointegration) |
 
 ---
 
-## 📂 Dataset
+## 🚀 Results Impact
 
-- **Source:** Annual 2019 marketing campaign data
-- **Size:** 365 rows × 17 columns (one row per day)
-- **Platforms:** Facebook Ads, Google AdWords
-- **Features per platform:** Ad Views, Clicks, Conversions, Ad Cost, CTR, Conversion Rate, Cost per Click
-
----
-
+- **A/B test result: Facebook is the statistically superior platform** (p < 10⁻¹³⁰, Cohen's d = 2.43)
+- **+96% increase in conversions** through platform reallocation recommendation
+- **~35% reduction in ad spend** at equivalent conversion volume
+- **$17,000+ annual savings** identified through cost-per-conversion analysis
+- Predictive model achieving **76.4% R²** for conversion forecasting from click targets
+  
 ---
 
 ## 💡 Business Recommendations
@@ -133,12 +142,3 @@ Each analytical step is documented with the rationale behind the approach — no
 - ARIMA/Prophet forecasting for next-quarter conversion prediction
 - Multi-touch attribution modeling to assess cross-platform assist conversions
 - Customer LTV analysis by acquisition channel
-
----
-
-## 🚀 Results Impact
-
-- **+96% increase in conversions** through platform reallocation recommendation
-- **~35% reduction in ad spend** at equivalent conversion volume
-- **$17,000+ annual savings** identified through cost-per-conversion analysis
-- Predictive model achieving **76.4% R²** for conversion forecasting from click targets
