@@ -1,4 +1,4 @@
-## 📊 Campaign IQ: Ad Campaign Performance Analyzer
+## Campaign IQ: Ad Campaign Performance Analyzer
 
 
 An end-to-end data analysis project that applies A/B testing, hypothesis testing, regression modeling, and time-series analysis to evaluate the performance of Facebook and AdWords (now Google Ads) ad campaigns, helping marketing teams make data-driven budget decisions.
